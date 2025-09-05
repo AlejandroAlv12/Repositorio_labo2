@@ -1,0 +1,44 @@
+
+.main{
+    border-radius: 30px;
+    border: 5px solid black;
+    overflow: hidden;
+}
+
+.container {
+    display: grid;
+    /* or inline-grid */
+    grid-template-columns:
+        2fr 1fr  2fr;
+}
+img {
+    width: 100%;
+    height: 100%;
+  object-fit: cover;
+  display: block;
+    object-position: center;
+    position: relative;
+
+
+}
+
+.item {
+    border: 5px solid black;
+    overflow: hidden;
+    position: relative;
+    height: 200px;
+    background-color: #F89426;
+  }
+
+.item-1{
+    border-radius: 25px 0 0 0;
+}
+.item-3{
+    border-radius: 0 25px 0 0;
+}
+.item-7{
+    border-radius: 0 0 0 25px;
+}
+.item-9{
+    border-radius: 0 0 25px 0;
+}
